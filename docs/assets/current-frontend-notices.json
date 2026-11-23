@@ -248,7 +248,7 @@
     },
     {
       "name": "fly-january",
-      "source_url": "https://pypi.org/project/fly-january/0.1.1/",
+      "source_url": "https://pypi.org/project/fly-january/0.2.0/",
       "scope": "Exact Apache licence in the published wheel.",
       "notices": [
         {
@@ -256,8 +256,8 @@
           "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
         }
       ],
-      "version": "0.1.1",
-      "archive_sha256": "7922f58074bcfea54429b849f68b650e0005eba5f3bfb4630d70f94258b4db27"
+      "version": "0.2.0",
+      "archive_sha256": "3c0940cae925edb37cb1c0017bdebcdb3f68e3789351b8f3dbe84f9aa46e995a"
     },
     {
       "name": "Retained corresponding terms",

@@ -4,10 +4,12 @@ this_file: WORK.md
 
 # Work in progress
 
+The catalogue uses fly-january 0.2.0 with FontLab chrome.
+
 ## Catalogue theme migration, 2026-11-23
 
 The local build and both CI jobs use `src_docs/build.sh` with
-`src_docs/mkdocs.yml`. The catalogue uses fly-january 0.1.1 with FontLab chrome.
+`src_docs/mkdocs.yml`.
 On Python 3.13.18, `bash build.sh` passed in strict mode with zero warnings.
 Two clean builds produced the same 55 files byte for byte. All six HTML files,
 including the 404 page, reference Fly’s versioned assets and contain one FontLab

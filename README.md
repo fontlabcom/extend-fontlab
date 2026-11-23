@@ -28,7 +28,7 @@ Extensions, scripts, plugins, templates for the FontLab font editor
 
 ## Build the website
 
-ProperDocs renders `src_docs/md/` with the fly-january 0.1.1 theme installed
+ProperDocs renders `src_docs/md/` with the fly-january 0.2.0 theme installed
 from PyPI. GitHub Pages serves the generated `docs/` directory.
 
 <!-- shared-theme-integration:start -->
@@ -36,7 +36,7 @@ from PyPI. GitHub Pages serves the generated `docs/` directory.
 
 The theme supplies the FontLab menu and footer. The menu label is “Extend FontLab”.
 Site-specific styles live in `src_docs/md/css/site.css`. See [THEME.md](THEME.md)
-and the [fly-january adoption guide](https://pypi.org/project/fly-january/0.1.1/).
+and the [fly-january adoption guide](https://pypi.org/project/fly-january/0.2.0/).
 <!-- shared-theme-integration:end -->
 
 ## Main-branch publication

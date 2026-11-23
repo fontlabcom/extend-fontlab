@@ -5,7 +5,7 @@ this_file: src_docs/md/frontend-notices.md
 # Frontend notices
 
 
-The [browser-component record](assets/current-frontend-notices.json) binds the fly-january 0.1.1 and MaterialX 10.1.8 browser assets to exact upstream notices, package archives and source maps. The existing catalogue and third-party product terms remain unchanged.
+The [browser-component record](assets/current-frontend-notices.json) binds the fly-january 0.2.0 and MaterialX 10.1.8 browser assets to exact upstream notices, package archives and source maps. The existing catalogue and third-party product terms remain unchanged.
 
 The [English-only omission manifest](assets/english-search-omissions.json) binds all 35 unused lunr-languages 1.20.0 helpers, including Wordcut and TinySegmenter. The build rejects theme/search-language, corpus, vendor-set/hash and local HTML-reference drift before removing them. Nine core MaterialX assets remain, including two stylesheets with rem lengths rescaled by Fly. Historical complete outputs remain recovery evidence; omitted helpers are not represented as currently distributed or relicensed.
 
@@ -33,7 +33,7 @@ Fly supplies the local stylesheets and scripts in `assets/fly/`. The FontLab men
 | good-listener | 1.2.2 | [readme.md.txt](assets/current-frontend/good-listener/readme.md.txt) |
 | delegate | 3.2.0 | [readme.md.txt](assets/current-frontend/delegate/readme.md.txt) |
 | MaterialX | 10.1.8 | [materialx-10.1.5-LICENSE.txt](assets/current-frontend/retained/materialx-10.1.5-LICENSE.txt) |
-| fly-january | 0.1.1 | [apache-2.0.txt.txt](assets/current-frontend/retained/apache-2.0.txt.txt) |
+| fly-january | 0.2.0 | [apache-2.0.txt.txt](assets/current-frontend/retained/apache-2.0.txt.txt) |
 | Previous theme | archived terms | [cc-by-4.0.txt.txt](assets/current-frontend/retained/cc-by-4.0.txt.txt) |
 | Previous theme | archived terms | [w3c-focus-visible.txt.txt](assets/current-frontend/retained/w3c-focus-visible.txt.txt) |
 | Previous theme | archived terms | [mit-basecoat-css.txt.txt](assets/current-frontend/retained/mit-basecoat-css.txt.txt) |

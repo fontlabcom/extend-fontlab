@@ -41,7 +41,9 @@ folder. Source tests, artifacts, native acceptance and publication are separate.
 
 ## Verification
 
-Python 3.12+ and uv are required. The project pins ProperDocs 1.6.7 and MaterialX 10.1.5. A separately authorized isolated build uses `bash build.sh`; it writes docs/ and docs/.nojekyll. This is a build, not a runtime test or proof of a live site. The docs boundary suite runs with `uv run python -B -m unittest discover -s tests_docs -v`.
+Use uv and Python 3.13 to run the strict clean build with `bash build.sh`.
+It writes `docs/` and `docs/.nojekyll`. Run the docs boundary suite with
+`uv run python -B -m unittest discover -s tests_docs -v`.
 
 ## Boundaries
 
@@ -59,14 +61,10 @@ verification limits above govern this documentation milestone.
 <!-- shared-theme-integration:start -->
 ## Shared theme maintenance
 
-Read [THEME.md](THEME.md) before changing shared chrome, MaterialX configuration
-or component assets. This repository’s role is: extension catalogue.
-Shared browser behavior belongs in `fontlab-www-docstheme`; FontLab global menu
-source belongs in `img/docs/menu/fontlab.js`, Vexy menu source in
-`i.vexy.art/docs/menu/vexy.js`. Keep per-site content, branding and native builds here.
-Preserve one menu and one search control, documented ownership defaults, scoped
-`.fltheme-components` styles and `du-` component prefixes. Verify final generated
-HTML after overlays; a source-only change is not proof of a live deployment.
+Read [THEME.md](THEME.md) before changing catalogue styles or shared chrome.
+The fly-january 0.1.1 theme and `fly` plugin own the FontLab menu and footer.
+Set the site label under `extra.fly.chrome_options` in `src_docs/mkdocs.yml`.
+Keep catalogue CSS in `src_docs/md/css/site.css` and verify the generated HTML.
 Do not commit unrelated local edits or hand-edit generated CSS as the source fix.
 Work directly unless the current user explicitly requests delegation.
 <!-- shared-theme-integration:end -->

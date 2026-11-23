@@ -57,12 +57,22 @@ class SiteTests(unittest.TestCase):
                 if url.fragment and dest.suffix == '.html':
                     self.assertIn(unquote(url.fragment), Page(dest.read_text()).ids, (path, link))
 
-    def test_pages_have_light_menu_footer_local_search_and_correct_canonical(self):
+    def test_pages_have_fly_assets_fontlab_chrome_local_search_and_correct_canonical(self):
         for route in PAGES:
             page = Page((SITE / route).read_text())
             with self.subTest(route=route):
-                self.assertEqual([attrs.get('mode') for tag, attrs in page.tags if tag == 'fontlab-menu'], ['light'])
-                self.assertEqual([attrs.get('mode') for tag, attrs in page.tags if tag == 'fontlab-footer'], ['light'])
+                menus = [attrs for tag, attrs in page.tags if tag == 'fontlab-menu']
+                self.assertEqual(len(menus), 1)
+                self.assertEqual(menus[0]['site-label'], 'Extend FontLab')
+                self.assertEqual(menus[0]['mobile-search'], 'materialx')
+                self.assertEqual(menus[0]['mobile-menu'], 'materialx')
+                self.assertEqual(menus[0]['mode'], 'dark')
+                paths = [urlsplit(link).path for link in page.links]
+                for asset in ('fly.css', 'fly.js', 'fly-bridge.js'):
+                    self.assertEqual(sum(path.endswith('assets/fly/' + asset) for path in paths), 1)
+                self.assertFalse(any('fltheme26' in path for path in paths))
+                self.assertEqual(page.links.count('https://i.fontlab.com/menu/fontlab.js'), 1)
+                self.assertEqual([attrs.get('mode') for tag, attrs in page.tags if tag == 'fontlab-footer'], ['dark'])
                 self.assertEqual([attrs.get('data-md-color-scheme') for tag, attrs in page.tags if tag == 'body'], ['default'])
                 search = [attrs for tag, attrs in page.tags if attrs.get('data-md-component') == 'search-query']
                 self.assertEqual(len(search), 1)
@@ -92,12 +102,9 @@ class SiteTests(unittest.TestCase):
                     self.assertFalse(marker in path.read_bytes(), (path, marker))
 
     def test_original_catalogue_download_assets_and_licence_are_preserved(self):
-        expected = {'LICENSE': 'c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4', 'download/fontlab-8/fixes/fix_fontlab_8_for_macos_10_13.vfpy': '1b473e7ea4ec043f1ca9ddffd92167283a5c3fbba9a5c22815456edc29a0c2a6', 'src_docs/md/.nojekyll': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855', 'src_docs/md/CNAME': 'df08a4b4b77709368a7c96f8902024a8b16991862cd7a6f6049d5a28e670d21d', 'src_docs/md/css/site.css': '5457e963b42f0f5b5ff9ba6c49682520b1f0ad7d19dd5a05f383f0f6bd3cbf8e', 'src_docs/md/images/typerig/typerig-match-contours.png': '59cfabdc9aac24b3b207444d6129fe9a778228bcf4cebcfe4538dea6a965f42a', 'src_docs/md/images/typerig/typerig-panel.png': '2244db993cd0f02d5d85d98e39dae7b54a3cc763841ee52c63494fe5e102285e', 'src_docs/md/index.md': '69ae2debb740e63a905afd46bf50617f0b7538652f70f102c789e9d0896f3e67', 'src_docs/md/scripts.md': 'fc5126696e7316115036463d163cd0e4ac198be4b4b9b3ceb476ce701ed8b6fd', 'src_docs/md/typerig.md': '29208238e5193a83017e63ea2da0f09bdae17d0318c805663fd64d94f9eb2a0f', 'src_docs/md/varia/fixes.md': '40d91e56f2804d12f1e815d827464665731090250277997af6765e3a610002eb'}
+        expected = {'LICENSE': 'c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4', 'download/fontlab-8/fixes/fix_fontlab_8_for_macos_10_13.vfpy': '1b473e7ea4ec043f1ca9ddffd92167283a5c3fbba9a5c22815456edc29a0c2a6', 'src_docs/md/.nojekyll': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855', 'src_docs/md/CNAME': 'df08a4b4b77709368a7c96f8902024a8b16991862cd7a6f6049d5a28e670d21d', 'src_docs/md/css/site.css': 'e55046c0300aa898791348a357e5454f453bc00b7e3a5de691eddd893afef313', 'src_docs/md/images/typerig/typerig-match-contours.png': '59cfabdc9aac24b3b207444d6129fe9a778228bcf4cebcfe4538dea6a965f42a', 'src_docs/md/images/typerig/typerig-panel.png': '2244db993cd0f02d5d85d98e39dae7b54a3cc763841ee52c63494fe5e102285e', 'src_docs/md/index.md': '69ae2debb740e63a905afd46bf50617f0b7538652f70f102c789e9d0896f3e67', 'src_docs/md/scripts.md': 'fc5126696e7316115036463d163cd0e4ac198be4b4b9b3ceb476ce701ed8b6fd', 'src_docs/md/typerig.md': 'dc633cb8e020af753354b90d7aa04fbd92e4d644fa9a0499444ef2170c78d4a0', 'src_docs/md/varia/fixes.md': '40d91e56f2804d12f1e815d827464665731090250277997af6765e3a610002eb'}
         for name, digest in expected.items():
             payload = (ROOT / name).read_bytes()
-            if name == 'src_docs/md/css/site.css':
-                self.assertIn(b'.md-typeset p a { text-decoration: underline; }', payload)
-                payload = payload.split(b'\n/* Issue 233:')[0]
             self.assertEqual(hashlib.sha256(payload).hexdigest(), digest, name)
 
     def test_workflow_builds_every_main_push_and_requalifies_immutable_output(self):

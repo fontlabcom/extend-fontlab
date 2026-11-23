@@ -7,13 +7,11 @@ nav_order: 1
 
 # TypeRig
 
-<div class="fltheme-components">
-<div class="du-carousel" aria-label="TypeRig screenshots">
-<figure id="panel" class="du-carousel-item"><a href="../images/typerig/typerig-panel.png"><img src="../images/typerig/typerig-panel.png" alt="TypeRig tools panel"></a></figure>
-<figure id="contours" class="du-carousel-item"><a href="../images/typerig/typerig-match-contours.png"><img src="../images/typerig/typerig-match-contours.png" alt="TypeRig Match Contours tool"></a></figure>
+<div class="typerig-screenshots" role="region" aria-label="TypeRig screenshots">
+<figure id="panel"><a href="../images/typerig/typerig-panel.png"><img src="../images/typerig/typerig-panel.png" alt="TypeRig tools panel"></a></figure>
+<figure id="contours"><a href="../images/typerig/typerig-match-contours.png"><img src="../images/typerig/typerig-match-contours.png" alt="TypeRig Match Contours tool"></a></figure>
 </div>
-<nav aria-label="Screenshot selection"><a class="du-btn du-btn-sm" href="#panel">Tools panel</a> <a class="du-btn du-btn-sm" href="#contours">Match Contours</a></nav>
-</div>
+<nav aria-label="Screenshot selection"><a class="md-button" href="#panel">Tools panel</a> <a class="md-button" href="#contours">Match Contours</a></nav>
 
 **TypeRig** is a mighty collection of tools and scripts that extend the FontLab 8 & 7 font editor. TypeRig is developed by Vassil Kateliev. It works on the newest FontLab 8, and should work on FontLab 7 as well. Future versions will focus on FontLab 8.
 

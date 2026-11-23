@@ -5,9 +5,8 @@ docs_dir: md
 site_dir: ../docs
 use_directory_urls: true
 theme:
-  name: materialx
+  name: fly-january
   language: en
-  custom_dir: overrides
   font: false
   features:
     - navigation.top
@@ -15,11 +14,22 @@ theme:
     - content.code.copy
   palette:
     scheme: default
-    primary: black
-    accent: red
 plugins:
   - search:
       lang: [en]
+  - fly
+extra:
+  fly:
+    chrome: fontlab
+    chrome_options:
+      site-label: Extend FontLab
+      sticky: true
+    hue: cherry
+    links: accent
+    fonts:
+      roles:
+        body: {family: '"Outfit", system-ui, sans-serif'}
+        em: {style: italic}
 markdown_extensions:
   - attr_list
   - md_in_html
@@ -29,12 +39,6 @@ markdown_extensions:
       permalink: true
   - pymdownx.superfences
 extra_css:
-  - https://use.typekit.net/gav0zux.css
-  - https://i.fontlab.com/fltheme26/1.0.0/components.css
-  - https://i.fontlab.com/fltheme26/1.0.0/theme.css
   - css/site.css
-extra_javascript:
-  - https://i.fontlab.com/fltheme26/1.0.0/basecoat.js
-  - https://i.fontlab.com/fltheme26/1.0.0/theme.js
 hooks:
   - english_search.py

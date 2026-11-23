@@ -25,7 +25,7 @@ class LegalDistributionTests(unittest.TestCase):
             shutil.copyfile(ROOT / '.gitattributes', root / '.gitattributes')
             paths = {}
             policy = json.loads((ROOT / 'src_docs/md/assets/english-search-omissions.json').read_text())
-            self.assertEqual(len(policy['omitted']), 34)
+            self.assertEqual(len(policy['omitted']), 35)
             self.assertEqual(len(policy['retained']), 9)
             for row in policy['omitted']:
                 self.assertFalse((ROOT / 'docs' / row['path']).exists(), row['path'])

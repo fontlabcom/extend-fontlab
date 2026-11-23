@@ -4,11 +4,9 @@ this_file: DEPENDENCIES.md
 
 # Website dependencies
 
-uv.lock pins ProperDocs 1.6.7, MaterialX 10.1.5 and Python Markdown extensions.
-ProperDocs builds the pages; MaterialX supplies navigation, search and palettes.
-pymdown-extensions supplies fenced code support. Shared Basecoat, prefixed
-daisyUI and browser theme assets come from the versioned FontLab CDN.
+The build installs fly-january 0.1.1 from PyPI. It supplies the theme and
+`fly` plugin. ProperDocs 1.6.7 builds the site, MaterialX 10.1.8 supplies the
+English search implementation, and pymdown-extensions supplies fenced code.
 
-The main workflow uses `uv sync --locked --python 3.13`; it retains this exact
-existing stack. The docs tests use standard-library unittest and the already
-locked PyYAML. No production or test dependency was added.
+CI uses Python 3.13 and `uv sync --locked --python 3.13` to install the versions
+recorded in `uv.lock`. The docs tests use standard-library unittest and PyYAML.

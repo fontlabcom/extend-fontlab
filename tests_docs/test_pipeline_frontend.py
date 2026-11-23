@@ -13,7 +13,7 @@ class FrontendPayloadTests(unittest.TestCase):
         record = json.loads((ROOT / 'src_docs/md/assets/current-frontend-notices.json').read_text())
         self.assertEqual(record['scope'], 'Current English browser payload and exact retained notices; build dependencies and external services have separate provenance.')
         names = {row['name'] for row in record['components']}
-        self.assertTrue({'clipboard', 'tiny-emitter', 'select', 'good-listener', 'delegate', 'escape-html', 'focus-visible', 'rxjs', 'tslib', 'lunr', 'material-design-color', '@mdi/svg', '@fortawesome/fontawesome-free', '@primer/octicons', 'lucide-static'} <= names)
+        self.assertTrue({'clipboard', 'tiny-emitter', 'select', 'good-listener', 'delegate', 'escape-html', 'focus-visible', 'rxjs', 'tslib', 'lunr', 'material-design-color', '@mdi/svg', '@fortawesome/fontawesome-free', '@primer/octicons', 'lucide-static', 'fly-january', 'mkdocs-materialx'} <= names)
         page = (ROOT / 'src_docs/md/frontend-notices.md').read_text()
         count = 0
         for row in record['components']:
@@ -47,7 +47,7 @@ class FrontendPayloadTests(unittest.TestCase):
 
     def test_complete_current_output_contains_no_omitted_helper_or_font_binary(self):
         policy = json.loads((ROOT / 'src_docs/md/assets/english-search-omissions.json').read_text())
-        self.assertEqual(len(policy['omitted']), 34)
+        self.assertEqual(len(policy['omitted']), 35)
         for row in policy['omitted']:
             self.assertFalse((ROOT / 'docs' / row['path']).exists())
         for row in policy['retained']:

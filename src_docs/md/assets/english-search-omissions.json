@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "scope": "English-only current site output; the original 43-asset inventory remains historical evidence.",
+  "scope": "English-only search helpers and core MaterialX assets in the fly-january site.",
   "theme_language": "en",
   "search_languages": [
     "en"
   ],
   "upstream_helpers": {
     "name": "lunr-languages",
-    "version": "1.14.0",
-    "source_url": "https://registry.npmjs.org/lunr-languages/-/lunr-languages-1.14.0.tgz",
-    "archive_sha256": "73a8e812b88c8842c091fdd62488e798ae1594e8d770fd415cc643d2f67d05bf"
+    "version": "1.20.0",
+    "source_url": "https://registry.npmjs.org/lunr-languages/-/lunr-languages-1.20.0.tgz",
+    "archive_sha256": "b51d724caada60e72e9f2349de697b06ad27577848a26f2253be3347c1b76938"
   },
-  "reason": "MaterialX English search uses built-in Lunr English support; the exact 34 additional-language helpers are not loaded. Configuration, corpus language, references and all vendor hashes are checked before omission.",
+  "reason": "MaterialX English search uses built-in Lunr English support. The build checks configuration, corpus language, HTML references and all listed asset hashes before omitting the 35 additional-language helpers.",
   "omitted": [
     {
       "path": "assets/javascripts/lunr/min/lunr.ar.min.js",
@@ -22,40 +22,40 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.ar.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.ar.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.ar.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.da.min.js",
-      "sha256": "2a12734048eae74e0a05e5c108fdf24c2b71dfcd8da712336ca9e3d27ab92956",
+      "sha256": "12355dc52f49ec9cfd6e2b0fd63ee497a29b81c3f6407dc8127606c4acd19871",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.da.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.da.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.da.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.de.min.js",
-      "sha256": "bcaa7c5c19bc730c05bb91e22ae0e386e1ac4a0580c42b7d94f9b8757aadadab",
+      "sha256": "9682b22880003b6e5a4211448f1317d55236a9b891cce6624647e111e8bf82e0",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.de.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.de.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.de.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.du.min.js",
-      "sha256": "452da04fe449b9c65c61384fec582dc63824bd4e559fae2c3926a7790b68e976",
+      "sha256": "13e6571fe0be66528ae3c9303f4acaf0ab9e82263b75bf2ef29585ab4a82a57a",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.du.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.du.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.du.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.el.min.js",
@@ -66,51 +66,51 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.el.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.el.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.el.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.es.min.js",
-      "sha256": "dec4ec90bd6f478ca3e65636a8e3fedf512b23d01a51a01d7e7822f67ebbaaf8",
+      "sha256": "e3ecaf6091dfecf3ac77b268ef7439b0c0e5cb6155bd23eb077100101c5188cb",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.es.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.es.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.es.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.fi.min.js",
-      "sha256": "681541fcf5b1987ad8b00766e9c06389ecf99c3d7ae817fa891f923f691b8668",
+      "sha256": "ca86d20ce4ab1a51d273d5fe8f24510437a5ed69051ccfb7b2e2e3925434d71d",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.fi.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.fi.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.fi.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.fr.min.js",
-      "sha256": "4dd56aa2551e770ad26ef4b85092cd31447671e0e84b39514278547f54177377",
+      "sha256": "5250df248926dfed58b99bd3a980e19e95bf8d8735248ee471f61858c6afee80",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.fr.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.fr.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.fr.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.he.min.js",
-      "sha256": "3f7d5c28ada94d78c9bc8041e271c355800ba36dbab98ad95d57b6bc25993621",
+      "sha256": "38ce33dee0d65cbf3678e42e5986c554b7900bee8f1f9e0f8136dfd700c633c8",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.he.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.he.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.he.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.hi.min.js",
@@ -121,18 +121,18 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.hi.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.hi.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.hi.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.hu.min.js",
-      "sha256": "876c969bbf4a2b84738f4e0a14922ee331cb7c2193a621f65db7f836fdd33a38",
+      "sha256": "caa4f98730e32b7d711558a7c77d7c6b5d2855789a8cfd09deb52ec2f2d4a157",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.hu.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.hu.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.hu.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.hy.min.js",
@@ -143,18 +143,18 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.hy.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.hy.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.hy.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.it.min.js",
-      "sha256": "00a5073df2e922e5fded1c5a4d4011aec02472ab9d9182a7c6508d60b625c453",
+      "sha256": "a6b99eb8f9fb1c1898ef2b2a25e71421d1b754b67ad6a096bba644d83d319e3a",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.it.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.it.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.it.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.ja.min.js",
@@ -165,7 +165,7 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.ja.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.ja.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.ja.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.jp.min.js",
@@ -176,7 +176,7 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.jp.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.jp.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.jp.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.kn.min.js",
@@ -187,7 +187,7 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.kn.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.kn.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.kn.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.ko.min.js",
@@ -198,73 +198,84 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.ko.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.ko.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.ko.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.multi.min.js",
-      "sha256": "9761f475ae79f36420ff714df9950efb264effcf9230efd55b511a0de899e979",
+      "sha256": "ffaee7f1e07179595fe8a4b7c469761f90999470e1f04dcb0a94dc2c1cb44f9c",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.multi.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.multi.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.multi.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.nl.min.js",
-      "sha256": "399ef26d61ed2d5806f58ea723dfaca09f4a7c9b51e315bdd17482c8e3013a3e",
+      "sha256": "dbebf0651a067e32a8fa473a832c6ade3a9322a2aaf15637591234a3902e37f3",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.nl.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.nl.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.nl.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.no.min.js",
-      "sha256": "57f9db9290f9ed36080755f53ee342a04f55a5954e4add915d1c301a37464573",
+      "sha256": "acd8db242abb7f751000b259df6a670082e7b0c5ea7d59b496a43de401071963",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.no.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.no.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.no.min.js"
+    },
+    {
+      "path": "assets/javascripts/lunr/min/lunr.pl.min.js",
+      "sha256": "0402e9e885b05b0203b6ea35b54b572cedf74d65d0fec595c8b4cc7a6b646eeb",
+      "installed_distribution_sources": [
+        {
+          "distribution": "mkdocs-materialx",
+          "path": "material/templates/assets/javascripts/lunr/min/lunr.pl.min.js"
+        }
+      ],
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.pl.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.pt.min.js",
-      "sha256": "3a25d2abaa23063cf13fc56c19ae4cc5050cb6215115e9d08f4a6f4b78780067",
+      "sha256": "225f097191a13f371dcbb3749358b37a70a3578e2f8d5d5051710dfe7e21be4e",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.pt.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.pt.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.pt.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.ro.min.js",
-      "sha256": "cfa26a8ea4293d81e8547ba2321d703a0fe9881f0721fca5f33a3f80bf156ee9",
+      "sha256": "6d6701f14d8a510a36e2d7313e7ffd95697699cfcdaea0f285b8cc28311b03f9",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.ro.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.ro.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.ro.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.ru.min.js",
-      "sha256": "50ef3c0fab4a3f2d260e8973c63363aa0dcf02b559ea9d11d5f02b6197585c17",
+      "sha256": "a6d6a514a1acd902fab619e8ba55ff90ceb5cece128b60c0b6199de58bfc2acd",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.ru.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.ru.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.ru.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.sa.min.js",
@@ -275,29 +286,29 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.sa.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.sa.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.sa.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.stemmer.support.min.js",
-      "sha256": "2e7213605846a18014ec750910cb18a8a4c60bb23200103b3fad9ef27b10c705",
+      "sha256": "5ff7b6bd53462911fc1311c09f654085b748338aced249e719c0b16fda0b90fb",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.stemmer.support.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.stemmer.support.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.stemmer.support.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.sv.min.js",
-      "sha256": "942b165bcc8218e3246fc4735af9b1c2f66514366d0000be051bf1bb896d413e",
+      "sha256": "0c426be6a744a5cb0f8557f036a7d6988f0215fce0916d9138f95d1cc47e4e64",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.sv.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.sv.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.sv.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.ta.min.js",
@@ -308,7 +319,7 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.ta.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.ta.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.ta.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.te.min.js",
@@ -319,7 +330,7 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.te.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.te.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.te.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.th.min.js",
@@ -330,18 +341,18 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.th.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.th.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.th.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.tr.min.js",
-      "sha256": "e8bf57b1033b8bd92ea04a94c533015aa1a7f0a8d6830194b974e94e1e4aca3c",
+      "sha256": "b5d0675dcb5e0f699c0a04931b81e0637679bfef5f151db8168c636ae92781e4",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.tr.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.tr.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.tr.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.vi.min.js",
@@ -352,18 +363,18 @@
           "path": "material/templates/assets/javascripts/lunr/min/lunr.vi.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.vi.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.vi.min.js"
     },
     {
       "path": "assets/javascripts/lunr/min/lunr.zh.min.js",
-      "sha256": "d8c5b72c36ec9c3197602546e9ba5b57ada3f725d564a551bf16eabafb548e88",
+      "sha256": "2f61041574bd677c382c16a2edfe4767b1007e1ea3572e6b149bd159ff591a47",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
           "path": "material/templates/assets/javascripts/lunr/min/lunr.zh.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/min/lunr.zh.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/min/lunr.zh.min.js"
     },
     {
       "path": "assets/javascripts/lunr/tinyseg.js",
@@ -374,7 +385,7 @@
           "path": "material/templates/assets/javascripts/lunr/tinyseg.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/tinyseg.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/tinyseg.js"
     },
     {
       "path": "assets/javascripts/lunr/wordcut.js",
@@ -385,31 +396,31 @@
           "path": "material/templates/assets/javascripts/lunr/wordcut.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/lunr/wordcut.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/lunr/wordcut.js"
     }
   ],
   "retained": [
     {
-      "path": "assets/javascripts/bundle.1a8646e9.min.js",
-      "sha256": "165fe90e090a33040d28e2035d2a57d79528956d3502d10df04034e1805a550e",
+      "path": "assets/javascripts/bundle.fc193f93.min.js",
+      "sha256": "7b735958817d926da1b4c8adcd291e61396cda91f66587ad525583018dfe3f6b",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
-          "path": "material/templates/assets/javascripts/bundle.1a8646e9.min.js"
+          "path": "material/templates/assets/javascripts/bundle.fc193f93.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/bundle.1a8646e9.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/bundle.fc193f93.min.js"
     },
     {
-      "path": "assets/javascripts/bundle.1a8646e9.min.js.map",
-      "sha256": "da4072316d6c650e04873960d14596c6e05176e47304e3fe4e85c37f14fc30c3",
+      "path": "assets/javascripts/bundle.fc193f93.min.js.map",
+      "sha256": "f64a23e60a091176c443f85433a37159d74473844bbc714a776d2ac8eee36496",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
-          "path": "material/templates/assets/javascripts/bundle.1a8646e9.min.js.map"
+          "path": "material/templates/assets/javascripts/bundle.fc193f93.min.js.map"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/bundle.1a8646e9.min.js.map"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/bundle.fc193f93.min.js.map"
     },
     {
       "path": "assets/javascripts/workers/search.2c215733.min.js",
@@ -420,7 +431,7 @@
           "path": "material/templates/assets/javascripts/workers/search.2c215733.min.js"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/workers/search.2c215733.min.js"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/workers/search.2c215733.min.js"
     },
     {
       "path": "assets/javascripts/workers/search.2c215733.min.js.map",
@@ -431,7 +442,7 @@
           "path": "material/templates/assets/javascripts/workers/search.2c215733.min.js.map"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/javascripts/workers/search.2c215733.min.js.map"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/javascripts/workers/search.2c215733.min.js.map"
     },
     {
       "path": "assets/images/favicon.png",
@@ -442,51 +453,53 @@
           "path": "material/templates/assets/images/favicon.png"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/images/favicon.png"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/images/favicon.png"
     },
     {
-      "path": "assets/stylesheets/main.5cda52a2.min.css",
-      "sha256": "5cda52a25dc23a7627286e22ae61ba451a86d9f096bd6d58d038dcc1d18c64b0",
+      "path": "assets/stylesheets/main.314bbef5.min.css",
+      "sha256": "a9d6426d6198be70d52a93a4591704bf9a353b01c5a06a1ff85415b7eeb30d61",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
-          "path": "material/templates/assets/stylesheets/main.5cda52a2.min.css"
+          "path": "material/templates/assets/stylesheets/main.314bbef5.min.css",
+          "sha256": "314bbef5bf9ab3a776c5b1bb3ae42f0db5de636bfe2b1ddd6e67de3d35384d8b"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/stylesheets/main.5cda52a2.min.css"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/stylesheets/main.314bbef5.min.css"
     },
     {
-      "path": "assets/stylesheets/main.5cda52a2.min.css.map",
-      "sha256": "ff69edf48068358e8e1365d679688cff2fafd5ba22a6d5028b36aca77b25732d",
+      "path": "assets/stylesheets/main.314bbef5.min.css.map",
+      "sha256": "e7ce84a82ecb2dd5bbb7914feb98086920f576c1164f24c5e1b52df4c979383b",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
-          "path": "material/templates/assets/stylesheets/main.5cda52a2.min.css.map"
+          "path": "material/templates/assets/stylesheets/main.314bbef5.min.css.map"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/stylesheets/main.5cda52a2.min.css.map"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/stylesheets/main.314bbef5.min.css.map"
     },
     {
-      "path": "assets/stylesheets/palette.d7242098.min.css",
-      "sha256": "d7242098f764a75b0c7bedcabeaa8c7545c40b059927d6739d36d12aff9fdafc",
+      "path": "assets/stylesheets/palette.a45159b5.min.css",
+      "sha256": "0c0adc8593b01c280e96f27923a8ed0ccecb88aca1b93ffac98c0c27b44b19d6",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
-          "path": "material/templates/assets/stylesheets/palette.d7242098.min.css"
+          "path": "material/templates/assets/stylesheets/palette.a45159b5.min.css",
+          "sha256": "a45159b56103e8b1ad8240a01ec0235924a2bd19e00572efaf4243e82128792d"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/stylesheets/palette.d7242098.min.css"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/stylesheets/palette.a45159b5.min.css"
     },
     {
-      "path": "assets/stylesheets/palette.d7242098.min.css.map",
-      "sha256": "8caba988f360ae9f72bdffd2c8b7af78ecff2045491e7470b331d135bf58f4ff",
+      "path": "assets/stylesheets/palette.a45159b5.min.css.map",
+      "sha256": "3e55b1e2a9d12b0c7ed73ff64501a5855e8dfc8b2b62e855da04bd663fcf7ccd",
       "installed_distribution_sources": [
         {
           "distribution": "mkdocs-materialx",
-          "path": "material/templates/assets/stylesheets/palette.d7242098.min.css.map"
+          "path": "material/templates/assets/stylesheets/palette.a45159b5.min.css.map"
         }
       ],
-      "sdist_member": "mkdocs_materialx-10.1.5/material/templates/assets/stylesheets/palette.d7242098.min.css.map"
+      "sdist_member": "mkdocs_materialx-10.1.8/material/templates/assets/stylesheets/palette.a45159b5.min.css.map"
     }
   ]
 }

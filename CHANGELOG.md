@@ -2,6 +2,10 @@
 this_file: CHANGELOG.md
 ---
 
+## Unreleased
+
+- Site now uses the fly-january 0.1.1 theme (chrome: fontlab)
+
 ## 2026-11-12 — D46 documentation pass
 
 - State at `a42086e`: the https-only redirect refusal (`95869b7`) and the live parity check (`c1519e5`, `632b65b`) above are on main; Documentation CI success on `564df25`, pages build and deployment success on `a42086e`.

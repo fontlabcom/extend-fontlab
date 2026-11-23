@@ -2,7 +2,21 @@
 this_file: WORK.md
 ---
 
-# Work in progress (2026-11-12, D46 status note)
+# Work in progress
+
+## Catalogue theme migration, 2026-11-23
+
+The local build and both CI jobs use `src_docs/build.sh` with
+`src_docs/mkdocs.yml`. The catalogue uses fly-january 0.1.1 with FontLab chrome.
+On Python 3.13.18, `bash build.sh` passed in strict mode with zero warnings.
+Two clean builds produced the same 55 files byte for byte. All six HTML files,
+including the 404 page, reference Fly’s versioned assets and contain one FontLab
+menu and footer. The five catalogue pages retain local English search.
+`uv run python -B -m unittest discover -s tests_docs -v` ran 51 tests.
+Fifty passed and the opt-in live parity check was skipped.
+Desktop and mobile browser checks remain with the rollout orchestrator.
+
+## D46 status note, 2026-11-12
 
 - State: main `a42086e`; Documentation CI success on `564df25`, pages deployment success on `a42086e`. Live parity check (`c1519e5`, https-only redirects `95869b7`) is on main.
 - Open: decide Cloudflare Rocket Loader / Web Analytics for extend.fontlab.com, then rerun the live parity check (TODO).

@@ -235,31 +235,34 @@
       ]
     },
     {
-      "name": "MaterialX10.1.5",
-      "source_url": "https://github.com/jaywhj/mkdocs-materialx/blob/c088af2faa3a75dd4b9cded468eca285b6775d71/LICENSE",
-      "scope": "Publisher pinned10.1.5 licence",
+      "name": "mkdocs-materialx",
+      "source_url": "https://github.com/jaywhj/mkdocs-materialx/blob/9822de7fce387ed951366a78074879f0424e1aed/LICENSE",
+      "scope": "Exact MaterialX licence. The retained public filename dates from 10.1.5.",
       "notices": [
         {
           "path": "assets/current-frontend/retained/materialx-10.1.5-LICENSE.txt",
           "sha256": "e1150f26b4c0f872627b39fda49ae3bd850304f2f7f3171ae0531c1f8f4dd078"
         }
-      ]
+      ],
+      "version": "10.1.8"
     },
     {
-      "name": "Retained corresponding terms",
-      "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "name": "fly-january",
+      "source_url": "https://pypi.org/project/fly-january/0.1.1/",
+      "scope": "Exact Apache licence in the published wheel.",
       "notices": [
         {
           "path": "assets/current-frontend/retained/apache-2.0.txt.txt",
           "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
         }
-      ]
+      ],
+      "version": "0.1.1",
+      "archive_sha256": "7922f58074bcfea54429b849f68b650e0005eba5f3bfb4630d70f94258b4db27"
     },
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical theme notice retained at its public URL.",
       "notices": [
         {
           "path": "assets/current-frontend/retained/cc-by-4.0.txt.txt",
@@ -270,7 +273,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical theme notice retained at its public URL.",
       "notices": [
         {
           "path": "assets/current-frontend/retained/w3c-focus-visible.txt.txt",
@@ -281,7 +284,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical theme notice retained at its public URL.",
       "notices": [
         {
           "path": "assets/current-frontend/retained/mit-basecoat-css.txt.txt",
@@ -292,7 +295,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical theme notice retained at its public URL.",
       "notices": [
         {
           "path": "assets/current-frontend/retained/mit-daisyui.txt.txt",
@@ -303,7 +306,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical theme notice retained at its public URL.",
       "notices": [
         {
           "path": "assets/current-frontend/retained/mit-tailwindcss.txt.txt",
@@ -314,7 +317,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical theme notice retained at its public URL.",
       "notices": [
         {
           "path": "assets/current-frontend/retained/ofl-roboto.txt.txt",
@@ -325,7 +328,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical theme notice retained at its public URL.",
       "notices": [
         {
           "path": "assets/current-frontend/retained/ofl-robotomono.txt.txt",
@@ -336,8 +339,8 @@
   ],
   "source_maps": [
     {
-      "path": "assets/javascripts/bundle.1a8646e9.min.js.map",
-      "sha256": "da4072316d6c650e04873960d14596c6e05176e47304e3fe4e85c37f14fc30c3",
+      "path": "assets/javascripts/bundle.fc193f93.min.js.map",
+      "sha256": "f64a23e60a091176c443f85433a37159d74473844bbc714a776d2ac8eee36496",
       "sources_count": 211,
       "sources": [
         {
@@ -1358,7 +1361,7 @@
         },
         {
           "source": "src/templates/assets/javascripts/_/index.ts",
-          "sha256": "640010b947ed9036cefd257b1e713a7e99d5841c70f168aaf17e42bc75f413c3",
+          "sha256": "fc9562c1f8d549e0d4eaf48b2518080ac2cf4aaf931868f0ce7dcd82f167c806",
           "source_scope": "MaterialX preferred source, supplied inside unchanged source map with original headers"
         },
         {
@@ -1438,7 +1441,7 @@
         },
         {
           "source": "src/templates/assets/javascripts/components/content/code/_/index.ts",
-          "sha256": "a957a55992c6a3aceeee536689f5cd304ab89054a8bf06c561ba914353ee7b54",
+          "sha256": "736502ea761c3bd3a3aa7e2b278721a074d5055ac4e6f59263e56e54a14e18ba",
           "source_scope": "MaterialX preferred source, supplied inside unchanged source map with original headers"
         },
         {
@@ -1453,7 +1456,7 @@
         },
         {
           "source": "src/templates/assets/javascripts/components/content/mermaid/index.css",
-          "sha256": "a1837d0d74af14834af467e3d06174bf91812925628f49c7d618fe86af724c74",
+          "sha256": "e857c5dadb6e4751766677d1562b83caaaab979d8b268c5eb4e6b37685e8dc61",
           "source_scope": "MaterialX preferred source, supplied inside unchanged source map with original headers"
         },
         {
@@ -1528,7 +1531,7 @@
         },
         {
           "source": "src/templates/assets/javascripts/integrations/instant/index.ts",
-          "sha256": "3acc3103859a08183bda1779f70f0470b1937a8ad8afb2ffd1b1e135d863e687",
+          "sha256": "095050c5c89c28d0fe21fdbd15a9723af99f99e7f3246538095fb6683bf0f0cb",
           "source_scope": "MaterialX preferred source, supplied inside unchanged source map with original headers"
         },
         {
@@ -1543,7 +1546,7 @@
         },
         {
           "source": "src/templates/assets/javascripts/integrations/search/worker/_/index.ts",
-          "sha256": "9261d64b0383b3cf39d14bf363f594fff1cb3e8acc96dfeac4719bd332e3aa9f",
+          "sha256": "823a007b59da4c119ca154dee22e19156e9bd1c6385d97d618c80a7364906be9",
           "source_scope": "MaterialX preferred source, supplied inside unchanged source map with original headers"
         },
         {
@@ -1728,8 +1731,8 @@
       ]
     },
     {
-      "path": "assets/stylesheets/main.5cda52a2.min.css.map",
-      "sha256": "ff69edf48068358e8e1365d679688cff2fafd5ba22a6d5028b36aca77b25732d",
+      "path": "assets/stylesheets/main.314bbef5.min.css.map",
+      "sha256": "e7ce84a82ecb2dd5bbb7914feb98086920f576c1164f24c5e1b52df4c979383b",
       "sources_count": 51,
       "sources": [
         {
@@ -1990,8 +1993,8 @@
       ]
     },
     {
-      "path": "assets/stylesheets/palette.d7242098.min.css.map",
-      "sha256": "8caba988f360ae9f72bdffd2c8b7af78ecff2045491e7470b331d135bf58f4ff",
+      "path": "assets/stylesheets/palette.a45159b5.min.css.map",
+      "sha256": "3e55b1e2a9d12b0c7ed73ff64501a5855e8dfc8b2b62e855da04bd663fcf7ccd",
       "sources_count": 5,
       "sources": [
         {
@@ -2030,27 +2033,29 @@
       "Lucide1.11.0"
     ],
     "path_tuple_scope": {
-      "observed": 45,
-      "exact_installed_matches": 43,
+      "observed": 44,
+      "exact_installed_matches": 42,
       "optimized_css_refs": {
         "lucide/focus.svg": "--md-code-select-icon",
         "lucide/download.svg": "--md-code-download-icon"
       }
     },
-    "source_url": "https://github.com/jaywhj/mkdocs-materialx/blob/c088af2faa3a75dd4b9cded468eca285b6775d71/src/templates/assets/stylesheets/main/components/_code.scss",
-    "source_sha256": "a91265790a0f86367b44e4acda243f5f3d75795a01d53bb9a2cd91c4b24f85ca",
+    "source_url": "https://github.com/jaywhj/mkdocs-materialx/blob/9822de7fce387ed951366a78074879f0424e1aed/src/templates/assets/stylesheets/main/components/_code.scss",
+    "source_sha256": "b8730169d00959bd9edbba7961bfd71210d693fdc118907dfdb17841b0453b29",
     "limit": "Path-bearing SVG d tuples only, not all geometry. Two optimized CSS tuples use exact pinned SCSS Lucide focus/download references; no byte-identical geometry claim for these two."
   },
   "external_services": {
-    "fltheme26": "HTTPS includes use the external FontLab service; its implementation bytes are not copied into this payload. Retained notices do not freeze later service responses.",
-    "Adobe_Fonts": "The existing https://use.typekit.net/gav0zux.css stylesheet is an external Adobe Fonts service; theme.font is false. No local font binary is redistributed and later external responses are not frozen."
+    "FontLab_chrome": "The menu and footer use https://i.fontlab.com/menu/fontlab.js.",
+    "Adobe_Fonts": "Fly loads its default Adobe font kits from https://use.typekit.net/.",
+    "Google_Fonts": "Material Symbols for Fly controls load from Google Fonts.",
+    "PhotoSwipe": "Fly loads PhotoSwipe 5.4.4 CSS from jsDelivr and requests its scripts for lightbox links."
   },
-  "language_helpers": "The exact34 lunr-languages1.14.0 assets, including Wordcut/TinySegmenter, are omitted under the guarded English-only manifest, not relicensed or represented as shipped.",
+  "language_helpers": "The English-only build omits all 35 additional-language helpers from lunr-languages 1.20.0, including Wordcut and TinySegmenter.",
   "publisher_source": {
-    "tag": "10.1.5",
-    "commit": "c088af2faa3a75dd4b9cded468eca285b6775d71",
+    "tag": "10.1.8",
+    "commit": "9822de7fce387ed951366a78074879f0424e1aed",
     "package_json_sdist_exact": true,
-    "lock_root_label": "10.1.4",
-    "scope": "The observed stale root label is retained; exact dependency versions/integrities and all actual source-map/vendor bytes are verified separately."
+    "lock_root_label": "10.1.8",
+    "scope": "MaterialX source release and dependency lock for the shipped browser assets."
   }
 }

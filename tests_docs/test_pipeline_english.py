@@ -7,6 +7,7 @@ import tempfile
 from types import SimpleNamespace
 import unittest
 
+from fly_january.assets import rescale_materialx
 from src_docs import english_search
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,26 +26,27 @@ class EnglishSearchTests(unittest.TestCase):
             target = self.site / row['path']
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(data)
+        rescale_materialx(self.site)
         (self.site / 'search').mkdir()
         self.index = {'config': {'lang': ['en']}, 'docs': [{'location': 'index.html', 'title': 'Glyph tools', 'text': 'Meaningful complete search fixture'}]}
         (self.site / 'search/search_index.json').write_text(json.dumps(self.index))
-        (self.site / 'index.html').write_text('<html><script src="assets/javascripts/bundle.1a8646e9.min.js"></script></html>')
-        self.config = {'theme': {'language': 'en'}, 'plugins': {'materialx/search': SimpleNamespace(config={'lang': ['en']})}, 'docs_dir': str(ROOT / 'src_docs/md'), 'site_dir': str(self.site)}
+        (self.site / 'index.html').write_text('<html><script src="assets/javascripts/bundle.fc193f93.min.js"></script></html>')
+        self.config = {'theme': {'language': 'en'}, 'plugins': {'fly-january/search': SimpleNamespace(config={'lang': ['en']})}, 'docs_dir': str(ROOT / 'src_docs/md'), 'site_dir': str(self.site)}
 
-    def test_exact_english_payload_omits_only_all_34_unused_helpers(self):
+    def test_exact_english_payload_omits_only_all_35_unused_helpers(self):
         self.assertIs(english_search.on_config(self.config), self.config)
         before = {p.relative_to(self.site).as_posix(): p.read_bytes() for p in self.site.rglob('*') if p.is_file()}
         english_search.on_post_build(self.config)
         after = {p.relative_to(self.site).as_posix(): p.read_bytes() for p in self.site.rglob('*') if p.is_file()}
         removed = set(before) - set(after)
-        self.assertEqual(len(removed), 34)
+        self.assertEqual(len(removed), 35)
         self.assertEqual(removed, {row['path'] for row in self.inventory['generated_vendor_assets'] if '/lunr/' in row['path']})
         self.assertEqual(after, {name: data for name, data in before.items() if name not in removed})
 
     def test_non_english_theme_or_search_configuration_is_rejected(self):
         for languages, theme in [(['fr'], 'en'), (['en', 'fr'], 'en'), (['en'], 'fr'), ([], 'en')]:
             with self.subTest(languages=languages, theme=theme):
-                self.config['plugins']['materialx/search'].config['lang'] = languages
+                self.config['plugins']['fly-january/search'].config['lang'] = languages
                 self.config['theme']['language'] = theme
                 with self.assertRaisesRegex(ValueError, 'English'):
                     english_search.on_config(self.config)
@@ -62,7 +64,7 @@ class EnglishSearchTests(unittest.TestCase):
             english_search.on_post_build(self.config)
 
     def test_changed_helper_or_retained_vendor_bytes_are_rejected_before_deletion(self):
-        for path in ['assets/javascripts/lunr/wordcut.js', 'assets/javascripts/bundle.1a8646e9.min.js']:
+        for path in ['assets/javascripts/lunr/wordcut.js', 'assets/javascripts/bundle.fc193f93.min.js']:
             with self.subTest(path=path):
                 target = self.site / path
                 before = target.read_bytes()
@@ -90,7 +92,7 @@ class EnglishSearchTests(unittest.TestCase):
         self.assertTrue((self.site / 'assets/javascripts/lunr/wordcut.js').is_file())
 
     def test_external_source_notice_link_does_not_load_a_local_helper(self):
-        (self.site / 'index.html').write_text('<a href="https://registry.npmjs.org/lunr-languages/-/lunr-languages-1.14.0.tgz">Original source</a><a href="assets/current-frontend/lunr/LICENSE.txt">Lunr notice</a>')
+        (self.site / 'index.html').write_text('<a href="https://registry.npmjs.org/lunr-languages/-/lunr-languages-1.20.0.tgz">Original source</a><a href="assets/current-frontend/lunr/LICENSE.txt">Lunr notice</a>')
         english_search.on_post_build(self.config)
         self.assertFalse((self.site / 'assets/javascripts/lunr/wordcut.js').exists())
 
@@ -99,7 +101,7 @@ class EnglishSearchTests(unittest.TestCase):
         from properdocs.config import load_config
         config = load_config(str(ROOT / 'src_docs/mkdocs.yml'))
         self.assertIs(english_search.on_config(config), config)
-        self.assertEqual(config['plugins']['materialx/search'].config['lang'], ['en'])
+        self.assertEqual(config['plugins']['fly-january/search'].config['lang'], ['en'])
 
     def test_manifest_count_or_helper_boundary_drift_is_rejected(self):
         policy = json.loads((ROOT / 'src_docs/md/assets/english-search-omissions.json').read_text())

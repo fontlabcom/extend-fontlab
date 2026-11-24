@@ -5,6 +5,9 @@ this_file: CHANGELOG.md
 ## Unreleased
 
 - Site now uses the fly-january 0.2.1 theme (chrome: fontlab)
+- Verified local catalogue routes and fragments, the FontLab menu and footer, and English search indexing for all five authored routes at `81b1bdb` (`tests_docs/test_site.py`).
+- Verified the catalogue download's local bytes and published URL in the source at `81b1bdb` (`test_original_catalogue_download_assets_and_licence_are_preserved` and `test_pinned_downloads_match_site_pages`).
+- Merged the owner guidance and the Fly migration at `81b1bdb`. The strict build produced 55 files, and the offline suite passed 50 tests with one opt-in live check skipped.
 
 ## 2026-11-14 — Functional work order documented
 

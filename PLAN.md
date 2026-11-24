@@ -4,32 +4,14 @@ this_file: PLAN.md
 
 # extend-fontlab: remaining plan
 
-> HELD (owner, 2026-11-12; root TODO.md owner-hold row): do not edit extend-fontlab or extend.fontlab.com until the owner lifts this. Rows below are not actionable now. Annotated 2026-11-17 (issue 258).
+The owner’s 2026-11-12 hold on extend-fontlab and extend.fontlab.com applies to every item below. Wait for the owner to lift it before starting this work.
 
-## Functional work order — 2026-11-14
+1. Check catalogue package names, routes and download targets against their maintained providers. Prioritize broken navigation, search and downloads. Use focused smoke checks for fixes and preserve public URLs, licence terms and authorship.
 
-Prioritize useful catalogue navigation, search and downloads while preserving existing URLs and shared-theme ownership. Keep package names and download targets consistent with their maintained providers; retain the unresolved Cloudflare live-byte decision.
+2. Verify fly-january on the generated desktop and mobile routes before publication. Follow THEME.md for shared-theme ownership. Check the FontLab menu and footer, local English search, focus on Escape, the TypeRig screenshot controls and downloads.
 
-[Test-infrastructure guidance; deprioritised by the owner functional-first rule 2026-11-15] Use small smoke checks and focused regressions for changed behavior and package boundaries. Keep the existing detailed acceptance tasks for a later testing pass; mandatory delivery hooks and current holds remain in force.
+3. Obtain the owner’s decision on Cloudflare Rocket Loader and Web Analytics for extend.fontlab.com. The owner can disable both or accept the page rewrites. Keep raw live-byte comparisons and record any resulting differences.
 
-The website catalogue for FontLab extensions, scripts, plugins and templates.
+4. Deliver the reviewed documentation after fresh graph and remote main checks, then verify both Documentation CI jobs and the applicable Pages publication. Check the source SHA and epoch, the generated commit’s parent and docs-only diff when present, and byte parity after rebuilding. Verify the automatic Pages build or the conditional request for bot-generated output or manual dispatch. Record the deployed revision where available and check for default-branch drift around an explicit request.
 
-1. Retain THEME.md ownership rules and verify generated desktop/mobile routes, search and downloads before publication.
-2. [HELD, owner hold 2026-11-12] Resolve the Cloudflare rewriting of live pages (Rocket Loader, Web Analytics beacon) or accept it, then rerun the live parity check (`EXTEND_FONTLAB_LIVE=1`, `tests_docs/test_live_parity.py`) after each rebuild; record deployment and live verification separately.
-
-The strict catalogue build uses `bash build.sh` with the locked fly-january 0.2.1 theme. Run the docs boundary suite with `uv run python -B -m unittest discover -s tests_docs -v`.
-
-Keep shared browser behavior in the shared theme project. Preserve existing downloads, public URLs, licence terms and authorship. Never hand-edit generated CSS as the source fix.
-
-Keep implementation, offline verification, native acceptance and delivery as
-separate milestones. Record verified scope in CHANGELOG and current checks in WORK.
-
-3. Qualify remaining strict public entity-byte/not-found scope while preserving
-   the recorded Cloudflare failure, consent continuation and unmet highlight-URL
-   literals. Retain the independently accepted narrower canonical/light/focus/mobile
-   observations; do not infer a source/provider cause or add a normalizer/security
-   workaround. Keep all-site routes/search/download/live acceptance open. Deliver
-   the factual Markdown successor through review, fresh graph/main guards and
-   applicable normal CI, referencing the qualified code milestone rather than a
-   recursive own-SHA note. For later affected publication retain source/output
-   lineage/epoch/parity, the conditional Pages route and its latest-default race.
+5. Check deployed page and download bytes, not-found responses and outstanding highlight URLs. After deployment, rerun `EXTEND_FONTLAB_LIVE=1 uv run python -B -m unittest discover -s tests_docs -p test_live_parity.py -v`. Record raw results separately from CI. Verify the outstanding highlight-URL literals and not-found behavior separately from the five pinned pages and download.

@@ -4,7 +4,7 @@ this_file: THEME.md
 
 # Extend FontLab theme
 
-The catalogue uses the published fly-january 0.2.0 theme on ProperDocs and
+The catalogue uses the published fly-january 0.2.1 theme on ProperDocs and
 MaterialX. Both the local builder and GitHub Actions read `src_docs/mkdocs.yml`.
 
 ## Configuration
@@ -13,7 +13,7 @@ MaterialX. Both the local builder and GitHub Actions read `src_docs/mkdocs.yml`.
   bare `search` plugin with English as its indexed language.
 - `extra.fly.chrome: fontlab` supplies the FontLab menu and footer.
   `extra.fly.chrome_options.site-label` sets the menu label to “Extend FontLab”.
-  Fly 0.2.0 renders both bars dark. The catalogue keeps a light page palette.
+  Fly 0.2.1 renders both bars dark. The catalogue keeps a light page palette.
 - Keep catalogue-specific styles in `src_docs/md/css/site.css`. Configure
   shared colour and typography through the theme’s `extra.fly` options.
   Body text uses locally available Outfit or the system sans serif.
@@ -31,4 +31,4 @@ following a result, returning focus on Escape, and the TypeRig screenshot
 controls. Preserve public page paths and extension downloads.
 
 The package README documents control ownership, component styling and font
-roles. [fly-january 0.2.0 on PyPI](https://pypi.org/project/fly-january/0.2.0/)
+roles. [fly-january 0.2.1 on PyPI](https://pypi.org/project/fly-january/0.2.1/)

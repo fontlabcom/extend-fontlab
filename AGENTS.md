@@ -62,7 +62,7 @@ verification limits above govern this documentation milestone.
 ## Shared theme maintenance
 
 Read [THEME.md](THEME.md) before changing catalogue styles or shared chrome.
-The fly-january 0.2.0 theme and `fly` plugin own the FontLab menu and footer.
+The fly-january 0.2.1 theme and `fly` plugin own the FontLab menu and footer.
 Set the site label under `extra.fly.chrome_options` in `src_docs/mkdocs.yml`.
 Keep catalogue CSS in `src_docs/md/css/site.css` and verify the generated HTML.
 Do not commit unrelated local edits or hand-edit generated CSS as the source fix.

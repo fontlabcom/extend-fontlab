@@ -4,7 +4,7 @@ this_file: DEPENDENCIES.md
 
 # Website dependencies
 
-The build installs fly-january 0.2.0 from PyPI. It supplies the theme and
+The build installs fly-january 0.2.1 from PyPI. It supplies the theme and
 `fly` plugin. ProperDocs 1.6.7 builds the site, MaterialX 10.1.8 supplies the
 English search implementation, and pymdown-extensions supplies fenced code.
 

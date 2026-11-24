@@ -4,7 +4,7 @@ this_file: WORK.md
 
 # Work in progress
 
-The catalogue uses fly-january 0.2.0 with FontLab chrome.
+The catalogue uses fly-january 0.2.1 with FontLab chrome.
 
 ## Catalogue theme migration, 2026-11-23
 

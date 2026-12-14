@@ -2,13 +2,6 @@
 this_file: CHANGELOG.md
 ---
 
-## Unreleased
-
-- Site now uses the fly-january 0.2.1 theme (chrome: fontlab)
-- Verified local catalogue routes and fragments, the FontLab menu and footer, and English search indexing for all five authored routes at `81b1bdb` (`tests_docs/test_site.py`).
-- Verified the catalogue download's local bytes and published URL in the source at `81b1bdb` (`test_original_catalogue_download_assets_and_licence_are_preserved` and `test_pinned_downloads_match_site_pages`).
-- Merged the owner guidance and the Fly migration at `81b1bdb`. The strict build produced 55 files, and the offline suite passed 50 tests with one opt-in live check skipped.
-
 ## 2026-11-14 — Functional work order documented
 
 - Added the owner's functional-progress-first guidance and repository-specific priorities, including cross-package compatibility and a later detailed testing pass. Existing mandatory hooks, holds and unfinished work remain in force.
@@ -61,8 +54,6 @@ bounded recovery attempt, not an established backend reset or live success.
 Earlier search, focus and accessibility limits remain. Independent review and
 actual delivery/deployment/live verification are still separate gates.
 
-
-
 ## 2026-11-06 — Issue 233 search pointer layering
 
 Raised only the reparented local search dialog above its outside-click overlay
@@ -78,8 +69,6 @@ opener. Earlier no-result intermittency and incomplete accessibility checks stay
 unresolved. These isolated local checks do not establish full live acceptance.
 Independent review, ordinary delivery, Actions, Pages and fresh live verification
 remain separate. No native or owner installation acceptance follows.
-
-
 
 ## 2026-11-06 — Issue 233 light catalogue and guarded Pages workflow
 
@@ -97,7 +86,6 @@ failure, permission, stale-source, competing-writer and cross-midnight parity
 cases. Independent review, normal integration, actual Actions/token/Pages and
 live verification remain separate pending gates. No native or owner installation
 acceptance follows. Earlier entries below remain unchanged history.
-
 
 ## 2026-11-05 — approved documentation applied
 
@@ -119,6 +107,7 @@ need independent review and canonical application. No new product test, native
 acceptance, artifact, integration or publication result is claimed.
 
 <!-- workspace-handoff:2026-11-03 -->
+
 ## 2026-11-03 — documentation handoff for November 2–3
 
 No new November 2–3catalogue/runtime delivery is attributed here; shared-theme ownership remains unchanged.
@@ -133,6 +122,7 @@ no runtime source, installation, native session, branch/ref, release or site was
 changed by this documentation maintenance. Source/archive/ordinary/native and
 promotion acceptance remain separate claims. Detailed workspace evidence is
 recorded in the root CHANGELOG and retained verification reports.
+
 <!-- /workspace-handoff -->
 
 # Changelog
@@ -148,7 +138,6 @@ recorded in the root CHANGELOG and retained verification reports.
 - Preserved Markdown content, page routes, downloadable files and specimen assets.
 - Added shared FontLab chrome, light/dark mode, search and scoped Basecoat/daisyUI.
 - Added uv build dependencies and a reproducible `./build.sh` entry point.
-
 
 ## 2026-11-07 — Exact frontend notices and English search assets
 

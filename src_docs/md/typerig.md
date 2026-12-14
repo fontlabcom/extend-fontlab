@@ -19,7 +19,7 @@ nav_order: 1
 
 Click the button below to download the TypeRig installer, then open the downloaded `install.vfpy` file in the FontLab app.
 
-[Download TypeRig installer](https://cdn.jsdelivr.net/gh/kateliev/TypeRig/install.vfpy){: .md-button .md-button--primary target="_blank" } [Documentation](https://kateliev.github.io/TypeRig/){: .md-button target="_blank" }
+[Download TypeRig installer](https://cdn.jsdelivr.net/gh/kateliev/TypeRig/install.vfpy){: .md-button .md-button--primary target="\_blank" } [Documentation](https://kateliev.github.io/TypeRig/){: .md-button target="\_blank" }
 
 ## Intro video
 
